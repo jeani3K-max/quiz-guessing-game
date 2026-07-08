@@ -50,3 +50,5 @@ This project helped me practice:
 **Jeffrey**
 
 GitHub: https://github.com/jeani3K-max
+<img width="960" height="480" alt="Screenshot 2026-07-08 133041" src="https://github.com/user-attachments/assets/b943fc78-f20e-4992-b72b-190e56a9dfa1" />
+<img width="955" height="481" alt="Screenshot 2026-07-08 132953" src="https://github.com/user-attachments/assets/e4bd1d61-dc47-4ea4-a098-ad6b0d44de29" />
